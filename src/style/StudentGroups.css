@@ -1,0 +1,21 @@
+.student-groups-container {
+  padding: 30px 40px;
+  background-color: #f8fafc;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.student-groups-container h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 30px;
+  color: #222;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+}
+
+.student-groups-container > div {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
